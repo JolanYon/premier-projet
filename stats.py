@@ -12,7 +12,7 @@ def maximum(nombres):
     return max(nombres)
 
 
-def minimun(nombres):
+def minimum(nombres):
     """Retourne le plus petit élément d'une liste."""
     if not nombres:
         raise ValueError("La liste ne peut pas etre vide")
