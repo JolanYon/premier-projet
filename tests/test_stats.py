@@ -1,5 +1,5 @@
 import pytest
-from stats import moyenne, maximum, minimun
+from stats import moyenne, maximum, minimum
 
 
 def test_moyenne_basique():
@@ -20,5 +20,5 @@ def test_maximum_liste_vide():
         maximum([])
 
 
-def test_minimun_basique():
-    assert minimun([4, 8, 15, 16, 23, 42]) == 4
+def test_minimum_basique():
+    assert minimum([4, 8, 15, 16, 23, 42]) == 4
